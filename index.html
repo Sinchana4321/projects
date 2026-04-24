@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Java Quiz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Java Synthax Quest</h1>
+
+<!-- Level Selection -->
+<div id="levelSelect" class="card">
+    <h2>Select Level</h2>
+    <button onclick="startQuiz('easy')">Easy</button>
+    <button onclick="startQuiz('medium')">Medium</button>
+    <button onclick="startQuiz('hard')">Hard</button>
+    
+</div>
+
+<!-- Quiz Box -->
+<div id="quizBox" class="card hidden">
+    <h2 id="levelTitle"></h2>
+    <p id="question"></p>
+
+    <input type="text" id="answer" placeholder="Single word answer">
+    <br>
+
+    <button onclick="submitAnswer()">Submit</button>
+    <p id="result"></p>
+
+    <button id="finalSubmit" class="hidden" onclick="showScore()">Final Submit</button>
+</div>
+
+<!-- Score Box -->
+<div id="scoreBox" class="card hidden">
+    <h2>Final Score</h2>
+    <p id="scoreText"></p>
+    <p id="saveStatus"></p>  
+    <div id="leaderboardPreview"></div> 
+    <button onclick="location.reload()">Play Again</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
